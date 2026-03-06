@@ -1,0 +1,17 @@
+/* Qui sommes-nous Image Offset */
+.img-offset {
+    margin-top: 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.img-offset::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    width: 80px;
+    height: 100%;
+    background-color: var(--eureka-yellow);
+    z-index: -1;
+}
